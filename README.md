@@ -3,6 +3,11 @@
 [![CI](https://github.com/trackbridge/sdk/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/trackbridge/sdk/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/trackbridge/sdk/blob/main/LICENSE)
 
+> [!WARNING]
+> **Maintenance mode.** `@trackbridge/sdk` v0.x is frozen while Trackbridge moves to a hosted model: one small SDK sends events to Trackbridge, which forwards them to Google, Meta and TikTok. Bug and security fixes only.
+>
+> Server-side Google Ads uploads (`serverTracker.trackConversion`) use the Google Ads API's `uploadClickConversions`, which has rejected new adopters since June 15, 2026 (`CUSTOMER_NOT_ALLOWLISTED_FOR_THIS_FEATURE`). If your Google Cloud project wasn't already uploading conversions before then, this path won't work for you.
+
 **Stop losing Google Ads conversions to client-side failures.**
 
 Trackbridge is a TypeScript SDK that fires conversion events from both the browser **and** your server, dedupes them automatically, and tells you exactly what happened. One install, two-sided tracking, zero guesswork.
